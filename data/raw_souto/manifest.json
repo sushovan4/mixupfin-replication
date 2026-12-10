@@ -1,0 +1,44 @@
+{
+  "description": "Inputs for the Souto (2023) replication (mixupfin.replicate_souto).",
+  "yahoo": {
+    "file": "yahoo_GSPC_DJI_RUT_VIX_2000-01-01_2026-12-07.csv",
+    "tickers": [
+      "^GSPC",
+      "^DJI",
+      "^RUT",
+      "^VIX"
+    ],
+    "start": "2000-01-01",
+    "end_exclusive": "2026-12-08",
+    "fields": "Open High Low Close Adj Close Volume",
+    "auto_adjust": false
+  },
+  "author_repo": {
+    "url": "https://github.com/hugogobato/Topological-Tail-Dependence-Evidence-from-Forecasting-Realized-Volatility",
+    "commit": "9cf11c58ff1d6a47a49e24e2555b09a4ad382b48",
+    "copied": "Results/Main Sample (xlsx); csv/ holds exports of the first eight columns of each forecast workbook and both sheets of Statistical Tests/Results.xlsx"
+  },
+  "oxford_man": {
+    "source": "https://web.archive.org/web/20220301022212id_/https://realized.oxford-man.ox.ac.uk/images/oxfordmanrealizedvolatilityindices.zip",
+    "use": "checked as candidate target only (rejected, corr <= 0.92)"
+  },
+  "sha256": {
+    "author_repo_results/Main Sample/DJIA/Forecasts new.xlsx": "0bcbe9014ce08cdb7ffdbae173b803d30ac41256e51f8ad31f35ce3963d51f15",
+    "author_repo_results/Main Sample/DJIA/Forecasts turbulent.xlsx": "5c99626abfadd5af2698066eb7347782bdf54c520f90238768d415059ee81004",
+    "author_repo_results/Main Sample/RUT/Forecasts new.xlsx": "5478f0ecc62233275d6d58ad83eaaae5dd6c38cc09dcc4d87780ab477eabb9f1",
+    "author_repo_results/Main Sample/RUT/Forecasts turbulent.xlsx": "1b52861173bdbe8a2de45a359ab141da150912160dab527649a7d76442f86c4c",
+    "author_repo_results/Main Sample/S&P 500/Forecasts new.xlsx": "50ee3480c690732226227408842807f21d82af75ed743d78aadf4002aa81f055",
+    "author_repo_results/Main Sample/S&P 500/Forecasts turbulent.1.xlsx": "dbd585b01d1f4c76b78e86d2a809c6f18111c5ace67b65bfa53ab1a3851d12bd",
+    "author_repo_results/Main Sample/Statistical Tests/Results.xlsx": "8d220e650115acbaf90f23dc044919f0714d304484a8a665bda75e72d1076e41",
+    "author_repo_results/csv/DJI_forecasts_full.csv": "22fc41e952dfec4af8cdceb904299a3a873e6a2cca3033d6a6b463e710258b8a",
+    "author_repo_results/csv/DJI_forecasts_turbulent.csv": "e418af847bc5638f746afa936c8add0cec41633aa77bb0da1a3c1021d72c69f1",
+    "author_repo_results/csv/RUT_forecasts_full.csv": "651931231e253481dc8b5b9aee26015f69a56d29ca0287284b7744c73ed3e1a2",
+    "author_repo_results/csv/RUT_forecasts_turbulent.csv": "b51453d68b47cbf0e6cd99e7d4b8ab7b375085f85e086b617a29df3e83a47a30",
+    "author_repo_results/csv/SPX_forecasts_full.csv": "1ee2c17e5746b008bb14f4b432fb99d020b2ad67e7e2d00851e482585fc56719",
+    "author_repo_results/csv/SPX_forecasts_turbulent.csv": "4aa8c6a3aba756261a2f9c5233a05b5f835bb2dfe55845c90e589709c961d8ec",
+    "author_repo_results/csv/statistical_tests_full_sample.csv": "bb63c4e068ee6f0f75c7d958bdf169dfc315c4c813377eda1775a8c4aad41bd0",
+    "author_repo_results/csv/statistical_tests_turbulent.csv": "563a62bab2361bd94c8898bf93d73852bfb0db854ba673f426f26a0f41dc5db1",
+    "oxford_man/oxfordmanrealizedvolatilityindices_wayback20220301.zip": "f620ad530e35e4e28c667cfd53a9b68e8cac42133bdf3e734614fffc58f87be1",
+    "yahoo_GSPC_DJI_RUT_VIX_2000-01-01_2026-12-07.csv": "4a57a60a3cc1155945faa91d2e02d43ce7412a3bf1ed4b2134d911543b46c688"
+  }
+}

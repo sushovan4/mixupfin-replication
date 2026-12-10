@@ -1,0 +1,32 @@
+{
+  "returns_first": "1992-01-03",
+  "returns_last": "2026-12-07",
+  "n_returns": 8794,
+  "n_returns_paper_span": 6283,
+  "first_date_per_index": {
+    "^GSPC": "1987-01-02",
+    "^DJI": "1992-01-02",
+    "^IXIC": "1987-01-02",
+    "^RUT": "1987-09-10"
+  },
+  "share_empty_H1": {
+    "w50": 0.0,
+    "w100": 0.0
+  },
+  "choices": {
+    "data": "Yahoo daily Close (auto_adjust; indices carry no adjustment), inner join of the four indices; ^DJI history on Yahoo starts 1992-01-02, so the common sample starts there",
+    "rips": "ripser maxdim=1, no threshold (full filtration), Euclidean metric on raw log returns",
+    "landscape": "persim PersLandscapeExact on the finite H1 pairs, all k; empty diagram -> 0",
+    "early_warning": {
+      "rolling_window": 500,
+      "kendall_window": 250,
+      "spec": "scipy.signal.periodogram(detrend='constant'), zero frequency dropped, mean over the lowest floor(n_freq/8) frequencies",
+      "var_ddof": 1,
+      "acf1": "sum((x_t-m)(x_t+1-m))/sum((x_t-m)^2) (R acf)",
+      "detrending": "R ksmooth normal kernel, bandwidth 25 days (sd = 9.27 days), applied to the 1000 observations ending at the test date",
+      "test_window": "250 statistics ending on the last trading day before the event date"
+    },
+    "unconditional": "every test window with 1000 observations of history, one per end date; percentile = 100 * share of windows with tau <= event tau",
+    "forecasting": "SPY close-to-close, h=21, log RV target, HAR(d,w,m)+drawdown+golden cross+log VIX benchmark, transform(norm, 30), expanding OLS from burn-in 756, CW with NW lags 21"
+  }
+}

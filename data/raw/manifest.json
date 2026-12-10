@@ -1,0 +1,200 @@
+{
+  "BTC-USD_2017-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T12:47:46.370498+00:00",
+    "first_date": "2017-01-01",
+    "last_date": "2024-12-30",
+    "n_rows": 2921,
+    "price_col": "Close",
+    "sha256": "2c2f24aa216764bdd825d0477846e345c6185dc1c6efa0d89cf6aeda63b630ed",
+    "start": "2017-01-01",
+    "ticker": "BTC-USD"
+  },
+  "EEM_2004-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:08.750442+00:00",
+    "first_date": "2004-01-02",
+    "last_date": "2024-12-30",
+    "n_rows": 5284,
+    "price_col": "Close",
+    "sha256": "d089397eb59f858f98233179f9599b1c1942d6d088cfe3d545dcf65b4aa7b80a",
+    "start": "2004-01-01",
+    "ticker": "EEM"
+  },
+  "EFA_2002-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:07.638162+00:00",
+    "first_date": "2002-01-02",
+    "last_date": "2024-12-30",
+    "n_rows": 5788,
+    "price_col": "Close",
+    "sha256": "e25189e61b2bce0534cabcd80c58e6221516e78aa8b0375cca9d1f989c8c455e",
+    "start": "2002-01-01",
+    "ticker": "EFA"
+  },
+  "ETH-USD_2017-11-10_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T12:50:54.944458+00:00",
+    "first_date": "2017-11-10",
+    "last_date": "2024-12-30",
+    "n_rows": 2608,
+    "price_col": "Close",
+    "sha256": "0924b0f20ac5b0a3d60b8c90f5e168c45e4f4b7f26a2afa65ba472045abed02b",
+    "start": "2017-11-10",
+    "ticker": "ETH-USD"
+  },
+  "GLD_2005-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:10.553434+00:00",
+    "first_date": "2005-01-03",
+    "last_date": "2024-12-30",
+    "n_rows": 5032,
+    "price_col": "Close",
+    "sha256": "dd9e852ffb14eefc6851753165d82a7342ad6245eaa48a83637f1f30ba7d7198",
+    "start": "2005-01-01",
+    "ticker": "GLD"
+  },
+  "IWM_2001-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:06.229822+00:00",
+    "first_date": "2001-01-02",
+    "last_date": "2024-12-30",
+    "n_rows": 6036,
+    "price_col": "Close",
+    "sha256": "e83195ff35d2b4d18db91a98a4bcf105b4393d32431840c95341b0ff6dd789f5",
+    "start": "2001-01-01",
+    "ticker": "IWM"
+  },
+  "QQQ_2000-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:03.283449+00:00",
+    "first_date": "2000-01-03",
+    "last_date": "2024-12-30",
+    "n_rows": 6288,
+    "price_col": "Close",
+    "sha256": "064331028eab2578ddc41f67a8854c2d7014336b19420c15a801d45af213a0cb",
+    "start": "2000-01-01",
+    "ticker": "QQQ"
+  },
+  "SPY_1993-02-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:12.323032+00:00",
+    "first_date": "1993-02-01",
+    "last_date": "2024-12-30",
+    "n_rows": 8036,
+    "price_col": "Close",
+    "sha256": "ebf3dc4d54583ecea256cfdfed4f502a1cc3486d72c42d76213607560fae266e",
+    "start": "1993-02-01",
+    "ticker": "SPY"
+  },
+  "SPY_2010-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:18:26.695463+00:00",
+    "first_date": "2010-01-04",
+    "last_date": "2024-12-30",
+    "n_rows": 3773,
+    "price_col": "Close",
+    "sha256": "bb9f01daa1185a05eecb1b2f53b515162137a794c94c06f5fbc981791a47b7b2",
+    "start": "2010-01-01",
+    "ticker": "SPY"
+  },
+  "TLT_2003-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:11.482682+00:00",
+    "first_date": "2003-01-02",
+    "last_date": "2024-12-30",
+    "n_rows": 5536,
+    "price_col": "Close",
+    "sha256": "9e9496b4d27585b221d889783e363eb88bce2d2543e1ac769ee77d9347836025",
+    "start": "2003-01-01",
+    "ticker": "TLT"
+  },
+  "^VIX_1993-02-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:13.326095+00:00",
+    "first_date": "1993-02-01",
+    "last_date": "2024-12-30",
+    "n_rows": 8036,
+    "price_col": "Close",
+    "sha256": "8e77d314c1d9714b6895573d6ee454afc22e8cc8c9c5e1c6fa10d0bb97d8b772",
+    "start": "1993-02-01",
+    "ticker": "^VIX"
+  },
+  "^VIX_2000-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:06.193275+00:00",
+    "first_date": "2000-01-03",
+    "last_date": "2024-12-30",
+    "n_rows": 6288,
+    "price_col": "Close",
+    "sha256": "0443f6750fe6b50d143ff216cb64c6a720008b37c48822145209eea42f0965bc",
+    "start": "2000-01-01",
+    "ticker": "^VIX"
+  },
+  "^VIX_2001-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:07.593483+00:00",
+    "first_date": "2001-01-02",
+    "last_date": "2024-12-30",
+    "n_rows": 6036,
+    "price_col": "Close",
+    "sha256": "16c4e48e1b0fff88ee319136226d42f24fceb6294731af6c4fbac4ebc7b6e9a6",
+    "start": "2001-01-01",
+    "ticker": "^VIX"
+  },
+  "^VIX_2002-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:08.719624+00:00",
+    "first_date": "2002-01-02",
+    "last_date": "2024-12-30",
+    "n_rows": 5788,
+    "price_col": "Close",
+    "sha256": "52e25f668103da8b4a835fbffff3b4912ae2f29426656adde26fc2886978e7c0",
+    "start": "2002-01-01",
+    "ticker": "^VIX"
+  },
+  "^VIX_2003-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:12.277541+00:00",
+    "first_date": "2003-01-02",
+    "last_date": "2024-12-30",
+    "n_rows": 5536,
+    "price_col": "Close",
+    "sha256": "019b73f576f77092e675274e5990b9ce4116df1a84fea76f7376f66522ac3b00",
+    "start": "2003-01-01",
+    "ticker": "^VIX"
+  },
+  "^VIX_2004-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:10.521482+00:00",
+    "first_date": "2004-01-02",
+    "last_date": "2024-12-30",
+    "n_rows": 5284,
+    "price_col": "Close",
+    "sha256": "6b0be2990e06df57f80fcc512f3969eebb9f999e21439dbe29a34232c15e8dbc",
+    "start": "2004-01-01",
+    "ticker": "^VIX"
+  },
+  "^VIX_2005-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:31:11.452382+00:00",
+    "first_date": "2005-01-03",
+    "last_date": "2024-12-30",
+    "n_rows": 5032,
+    "price_col": "Close",
+    "sha256": "e95be3e1c30e748382db531ee1b8057260ba186c98cc08f2dccb84b27cf8032d",
+    "start": "2005-01-01",
+    "ticker": "^VIX"
+  },
+  "^VIX_2010-01-01_2024-12-31.csv": {
+    "end": "2024-12-31",
+    "fetched_utc": "2026-10-25T13:18:28.121456+00:00",
+    "first_date": "2010-01-04",
+    "last_date": "2024-12-30",
+    "n_rows": 3773,
+    "price_col": "Close",
+    "sha256": "93069bbc49a4ed85c481b43331f5713969e1aed3a4f7af127a5dd82b05a71550",
+    "start": "2010-01-01",
+    "ticker": "^VIX"
+  }
+}

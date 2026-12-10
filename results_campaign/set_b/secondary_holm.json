@@ -1,0 +1,62 @@
+{
+  "+PL1 crypto": {
+    "p": 0.006047212495235313,
+    "p_holm": 0.07256654994282376,
+    "reject": false
+  },
+  "+PL2 crypto": {
+    "p": 0.02553657757201848,
+    "p_holm": 0.28090235329220326,
+    "reject": false
+  },
+  "+PENT crypto": {
+    "p": 0.4235604966820191,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+EDIV crypto": {
+    "p": 0.4409253899758699,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+PL1 non-crypto": {
+    "p": 0.8548655000334209,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+PL2 non-crypto": {
+    "p": 0.8641803063263649,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+EDIV non-crypto": {
+    "p": 0.9278520916780497,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+S crypto": {
+    "p": 0.9351334512996166,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+W0 non-crypto": {
+    "p": 0.9632845360939021,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+S non-crypto": {
+    "p": 0.9646196116953343,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+W0 crypto": {
+    "p": 0.9760059304802875,
+    "p_holm": 1.0,
+    "reject": false
+  },
+  "+PENT non-crypto": {
+    "p": 0.9926753148553068,
+    "p_holm": 1.0,
+    "reject": false
+  }
+}

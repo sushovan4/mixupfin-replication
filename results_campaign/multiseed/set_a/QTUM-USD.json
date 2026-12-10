@@ -1,0 +1,129 @@
+{
+  "key": "QTUM-USD",
+  "tau": {
+    "q95": 0.36120414733886713,
+    "q75": 0.14548003673553467
+  },
+  "seeds": {
+    "0": {
+      "n_ref_bars": 5,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 3,
+      "max_ref_lifetime": 0.20380282402038574
+    },
+    "1": {
+      "n_ref_bars": 5,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 0,
+      "max_ref_lifetime": 0.12099504470825195
+    },
+    "2": {
+      "n_ref_bars": 4,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 1,
+      "max_ref_lifetime": 0.1631866693496704
+    },
+    "3": {
+      "n_ref_bars": 6,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 3,
+      "max_ref_lifetime": 0.22415393590927124
+    },
+    "4": {
+      "n_ref_bars": 4,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 2,
+      "max_ref_lifetime": 0.2830411195755005
+    },
+    "5": {
+      "n_ref_bars": 5,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 0,
+      "max_ref_lifetime": 0.1439288854598999
+    },
+    "6": {
+      "n_ref_bars": 3,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 0,
+      "max_ref_lifetime": 0.047012925148010254
+    },
+    "7": {
+      "n_ref_bars": 2,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 1,
+      "max_ref_lifetime": 0.2345494031906128
+    },
+    "8": {
+      "n_ref_bars": 3,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 0,
+      "max_ref_lifetime": 0.12099504470825195
+    },
+    "9": {
+      "n_ref_bars": 3,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 2,
+      "max_ref_lifetime": 0.26059067249298096
+    },
+    "10": {
+      "n_ref_bars": 4,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 1,
+      "max_ref_lifetime": 0.1919047236442566
+    },
+    "11": {
+      "n_ref_bars": 4,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 2,
+      "max_ref_lifetime": 0.2656123638153076
+    },
+    "12": {
+      "n_ref_bars": 3,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 0,
+      "max_ref_lifetime": 0.129164457321167
+    },
+    "13": {
+      "n_ref_bars": 7,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 3,
+      "max_ref_lifetime": 0.27092665433883667
+    },
+    "14": {
+      "n_ref_bars": 4,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 2,
+      "max_ref_lifetime": 0.24209606647491455
+    },
+    "15": {
+      "n_ref_bars": 2,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 0,
+      "max_ref_lifetime": 0.12099504470825195
+    },
+    "16": {
+      "n_ref_bars": 3,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 0,
+      "max_ref_lifetime": 0.0480118989944458
+    },
+    "17": {
+      "n_ref_bars": 4,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 0,
+      "max_ref_lifetime": 0.13501393795013428
+    },
+    "18": {
+      "n_ref_bars": 4,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 1,
+      "max_ref_lifetime": 0.2142009735107422
+    },
+    "19": {
+      "n_ref_bars": 2,
+      "n_ref_bars_above_q95": 0,
+      "n_ref_bars_above_q75": 2,
+      "max_ref_lifetime": 0.20071947574615479
+    }
+  }
+}

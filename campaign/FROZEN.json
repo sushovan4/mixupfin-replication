@@ -1,0 +1,13 @@
+{
+  "sha256": "48611cf803127f329250997167f07f46c79b7d01adb9d7265e950357cd48027b",
+  "frozen_utc": "2026-12-08T23:15:10Z",
+  "approved_by": "S. Majhi",
+  "external_registration": null,
+  "files": {
+    "src/mixupfin/campaign.py": "dc0c2de8dc712734b33b7e225edb3d038a2b73ac107f857a2ee0dc8b8c6f7aa1",
+    "campaign/universe.json": "2c284a4f6d49104964a8a475e7ee0e9d71f4871d96976fdbca1dc34521a399a5",
+    "data/raw_panel/manifest.json": "97cf3f2e3c687e48a2b4678765598e29295ef49dbeaed66142ba2c90c3fc0616",
+    "tests/test_campaign.py": "6d6d1989c261bb665fdd69b3705dd66d1fd6f1522a4ed0b3f7d73fa207143849"
+  },
+  "note": "Plan frozen before any signal or forecast was computed on set A or set B."
+}

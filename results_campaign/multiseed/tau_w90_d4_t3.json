@@ -1,0 +1,9 @@
+{
+  "config": "w90_d4_t3",
+  "tau": {
+    "q95": 0.31491048038005826,
+    "q75": 0.13588863611221313
+  },
+  "n_windows": 400,
+  "null": "Gaussian random walk, same embedding/subsampling"
+}

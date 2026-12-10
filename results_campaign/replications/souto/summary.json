@@ -1,0 +1,830 @@
+{
+  "author_repo": "github.com/hugogobato/Topological-Tail-Dependence-Evidence-from-Forecasting-Realized-Volatility",
+  "author_commit": "9cf11c58ff1d6a47a49e24e2555b09a4ad382b48",
+  "yahoo_sha256": "4a57a60a3cc1155945faa91d2e02d43ce7412a3bf1ed4b2134d911543b46c688",
+  "wd": {
+    "original": {
+      "n": 5557,
+      "first": "2000-02-01",
+      "last": "2022-03-02"
+    },
+    "extended": {
+      "n": 6734,
+      "first": "2000-02-01",
+      "last": "2026-11-09"
+    },
+    "rips_maxdim2_check": [
+      {
+        "i": 0,
+        "date": "2000-02-01",
+        "rips_maxdim2": 0.049879488768056035,
+        "ours": 0.049879488768056035
+      },
+      {
+        "i": 1000,
+        "date": "2004-01-27",
+        "rips_maxdim2": 0.015521119348704815,
+        "ours": 0.015521119348704815
+      },
+      {
+        "i": 3000,
+        "date": "2012-01-04",
+        "rips_maxdim2": 0.06624464382954322,
+        "ours": 0.06624464382954322
+      },
+      {
+        "i": 5556,
+        "date": "2022-03-02",
+        "rips_maxdim2": 0.03402118243292851,
+        "ours": 0.03402118243292851
+      }
+    ],
+    "max_abs_diff_original_vs_extended_run_on_common_full_windows": 0.0,
+    "look_ahead_trading_days_in_author_dating": 21,
+    "author_saved_series_in_repo": false
+  },
+  "split": {
+    "N": 5557,
+    "n_train_rows": 4445,
+    "test_first": "2017-10-02",
+    "test_last": "2022-03-02",
+    "n_test_rows": 1112
+  },
+  "spx_full_test_table": {
+    "HAR": {
+      "published": {
+        "RMSE": 0.004613,
+        "MAE": 0.002923,
+        "QLIKE": 0.09991
+      },
+      "author_workbook_recomputed": {
+        "RMSE": 0.004612611331351944,
+        "MAE": 0.0029229602953539813,
+        "QLIKE": 0.09990465370780326
+      },
+      "replication_author_dates": {
+        "RMSE": 0.004612362513350962,
+        "MAE": 0.0029228687198408474,
+        "QLIKE": 0.09989689308432632
+      }
+    },
+    "HARX": {
+      "published": {
+        "RMSE": 0.004552,
+        "MAE": 0.002933,
+        "QLIKE": 0.09783
+      },
+      "author_workbook_recomputed": {
+        "RMSE": 0.004551776801050807,
+        "MAE": 0.0029333719977210344,
+        "QLIKE": 0.09783086892657067
+      },
+      "replication_author_dates": {
+        "RMSE": 0.004537630031182463,
+        "MAE": 0.002919591465389222,
+        "QLIKE": 0.09772001819189044
+      }
+    },
+    "NBEATSx": {
+      "published": {
+        "RMSE": 0.004464,
+        "MAE": 0.002752,
+        "QLIKE": 0.08799
+      },
+      "author_workbook_recomputed": {
+        "RMSE": 0.004464330090588508,
+        "MAE": 0.0027520118684025326,
+        "QLIKE": 0.08799226804049028
+      }
+    },
+    "NBEATSx-PH": {
+      "published": {
+        "RMSE": 0.004053,
+        "MAE": 0.002582,
+        "QLIKE": 0.08132
+      },
+      "author_workbook_recomputed": {
+        "RMSE": 0.004052502057103805,
+        "MAE": 0.002582259161318006,
+        "QLIKE": 0.08131499216773148
+      }
+    }
+  },
+  "target_and_forecast_checks": {
+    "SPX": {
+      "max_abs_diff_vs_author_actuals": 4.967532199407626e-06,
+      "median_abs_diff": 1.9454333739831256e-07,
+      "n_author_dates": 1100,
+      "author_dates_missing_from_test_rows": 0,
+      "test_rows_missing_from_author": [
+        "2017-10-09",
+        "2017-11-10",
+        "2018-10-08",
+        "2018-11-12",
+        "2019-10-14",
+        "2019-11-11",
+        "2020-10-12",
+        "2020-11-11",
+        "2021-06-18",
+        "2021-10-11",
+        "2021-11-11",
+        "2021-12-31"
+      ],
+      "author_HAR_last_two_equal": true,
+      "turbulent_vs_full_workbook_maxabs_HAR": 0.0,
+      "turbulent_vs_full_workbook_maxabs_HARX": 0.0,
+      "harx_implied_exog_scan": {
+        "corr_implied_vs_wd_shift-3": 0.8824947513617091,
+        "maxabs_resid_linear_fit_wd_shift-3": 0.001958030266373135,
+        "corr_implied_vs_wd_shift-2": 0.9049858492437455,
+        "maxabs_resid_linear_fit_wd_shift-2": 0.0015787322060242075,
+        "corr_implied_vs_wd_shift-1": 0.9244919542394081,
+        "maxabs_resid_linear_fit_wd_shift-1": 0.0013882560096667614,
+        "corr_implied_vs_wd_shift+0": 0.941893953413955,
+        "maxabs_resid_linear_fit_wd_shift+0": 0.0013042192012953733,
+        "corr_implied_vs_wd_shift+1": 0.9558393236769152,
+        "maxabs_resid_linear_fit_wd_shift+1": 0.0010229704975415598,
+        "corr_implied_vs_wd_shift+2": 0.9427703208703164,
+        "maxabs_resid_linear_fit_wd_shift+2": 0.0016592176783055308,
+        "corr_implied_vs_wd_shift+3": 0.9259565029161931,
+        "maxabs_resid_linear_fit_wd_shift+3": 0.001926267797670255
+      },
+      "max_abs_diff_HAR_ours_vs_author": 3.101423176870427e-06,
+      "max_abs_diff_HARX_ours_vs_author": 0.0014823168641135039,
+      "corr_HARX_ours_vs_author": 0.9988789638264094
+    },
+    "DJI": {
+      "max_abs_diff_vs_author_actuals": 5.2759472093620585e-06,
+      "median_abs_diff": 2.254660938696279e-07,
+      "n_author_dates": 1100,
+      "author_dates_missing_from_test_rows": 0,
+      "test_rows_missing_from_author": [
+        "2017-10-09",
+        "2017-11-10",
+        "2018-10-08",
+        "2018-11-12",
+        "2019-10-14",
+        "2019-11-11",
+        "2020-10-12",
+        "2020-11-11",
+        "2021-06-18",
+        "2021-10-11",
+        "2021-11-11",
+        "2021-12-31"
+      ],
+      "author_HAR_last_two_equal": true,
+      "turbulent_vs_full_workbook_maxabs_HAR": 0.0,
+      "turbulent_vs_full_workbook_maxabs_HARX": 0.0,
+      "harx_implied_exog_scan": {
+        "corr_implied_vs_wd_shift-3": 0.8821204801229426,
+        "maxabs_resid_linear_fit_wd_shift-3": 0.0017231238143929073,
+        "corr_implied_vs_wd_shift-2": 0.9046458109198036,
+        "maxabs_resid_linear_fit_wd_shift-2": 0.0013899058161745761,
+        "corr_implied_vs_wd_shift-1": 0.9241988388085844,
+        "maxabs_resid_linear_fit_wd_shift-1": 0.0012815689710344719,
+        "corr_implied_vs_wd_shift+0": 0.9416158361017302,
+        "maxabs_resid_linear_fit_wd_shift+0": 0.0011564991238744594,
+        "corr_implied_vs_wd_shift+1": 0.9555748909525132,
+        "maxabs_resid_linear_fit_wd_shift+1": 0.0009567907320580929,
+        "corr_implied_vs_wd_shift+2": 0.9425689106992422,
+        "maxabs_resid_linear_fit_wd_shift+2": 0.0015036521389417516,
+        "corr_implied_vs_wd_shift+3": 0.9258657235189334,
+        "maxabs_resid_linear_fit_wd_shift+3": 0.0017566606687964906
+      },
+      "max_abs_diff_HAR_ours_vs_author": 2.3182516960783273e-06,
+      "max_abs_diff_HARX_ours_vs_author": 0.0014305254910611416,
+      "corr_HARX_ours_vs_author": 0.9991257564748022
+    },
+    "RUT": {
+      "max_abs_diff_vs_author_actuals": 1.35055176709864e-05,
+      "median_abs_diff": 4.026286897639182e-07,
+      "n_author_dates": 1100,
+      "author_dates_missing_from_test_rows": 0,
+      "test_rows_missing_from_author": [
+        "2017-10-09",
+        "2017-11-10",
+        "2018-10-08",
+        "2018-11-12",
+        "2019-10-14",
+        "2019-11-11",
+        "2020-10-12",
+        "2020-11-11",
+        "2021-06-18",
+        "2021-10-11",
+        "2021-11-11",
+        "2021-12-31"
+      ],
+      "author_HAR_last_two_equal": true,
+      "turbulent_vs_full_workbook_maxabs_HAR": 0.0,
+      "turbulent_vs_full_workbook_maxabs_HARX": 0.0,
+      "harx_implied_exog_scan": {
+        "corr_implied_vs_wd_shift-3": 0.8806456536211654,
+        "maxabs_resid_linear_fit_wd_shift-3": 0.0017610967363319227,
+        "corr_implied_vs_wd_shift-2": 0.9030479766248829,
+        "maxabs_resid_linear_fit_wd_shift-2": 0.0014163868235997495,
+        "corr_implied_vs_wd_shift-1": 0.9227226092470521,
+        "maxabs_resid_linear_fit_wd_shift-1": 0.0011977188084937983,
+        "corr_implied_vs_wd_shift+0": 0.9404510680932496,
+        "maxabs_resid_linear_fit_wd_shift+0": 0.0011638697439528087,
+        "corr_implied_vs_wd_shift+1": 0.9549052821242648,
+        "maxabs_resid_linear_fit_wd_shift+1": 0.0008561022750407654,
+        "corr_implied_vs_wd_shift+2": 0.9441549600966004,
+        "maxabs_resid_linear_fit_wd_shift+2": 0.0013928674158544506,
+        "corr_implied_vs_wd_shift+3": 0.9298350075242914,
+        "maxabs_resid_linear_fit_wd_shift+3": 0.0016578288473321715
+      },
+      "max_abs_diff_HAR_ours_vs_author": 6.8935233393518924e-06,
+      "max_abs_diff_HARX_ours_vs_author": 0.0020441125883849127,
+      "corr_HARX_ours_vs_author": 0.9984752891725911
+    }
+  },
+  "dm_har_vs_harx_pvalues": {
+    "SPX|full|author_workbook|author|HAR vs HARX|MSE": 0.1086,
+    "SPX|full|author_workbook|author|HAR vs HARX|MAE": 0.6047,
+    "SPX|full|author_workbook|author|HAR vs HARX|QLIKE": 0.1448,
+    "SPX|full|replication|author|HAR vs HARX|MSE": 0.1239,
+    "SPX|full|replication|author|HAR vs HARX|MAE": 0.8858,
+    "SPX|full|replication|author|HAR vs HARX|QLIKE": 0.1371,
+    "SPX|full|replication|author|HAR vs HARX_causal|MSE": 0.2692,
+    "SPX|full|replication|author|HAR vs HARX_causal|MAE": 0.0118,
+    "SPX|full|replication|author|HAR vs HARX_causal|QLIKE": 0.769,
+    "SPX|full|replication|all_test_rows|HAR vs HARX|MSE": 0.126,
+    "SPX|full|replication|all_test_rows|HAR vs HARX|MAE": 0.8903,
+    "SPX|full|replication|all_test_rows|HAR vs HARX|QLIKE": 0.1402,
+    "SPX|full|replication|all_test_rows|HAR vs HARX_causal|MSE": 0.2726,
+    "SPX|full|replication|all_test_rows|HAR vs HARX_causal|MAE": 0.0123,
+    "SPX|full|replication|all_test_rows|HAR vs HARX_causal|QLIKE": 0.7704,
+    "SPX|turbulent|author_workbook|author|HAR vs HARX|MSE": 0.0584,
+    "SPX|turbulent|author_workbook|author|HAR vs HARX|MAE": 0.0881,
+    "SPX|turbulent|author_workbook|author|HAR vs HARX|QLIKE": 0.0865,
+    "SPX|turbulent|replication|author|HAR vs HARX|MSE": 0.0851,
+    "SPX|turbulent|replication|author|HAR vs HARX|MAE": 0.16,
+    "SPX|turbulent|replication|author|HAR vs HARX|QLIKE": 0.0958,
+    "SPX|turbulent|replication|author|HAR vs HARX_causal|MSE": 0.2432,
+    "SPX|turbulent|replication|author|HAR vs HARX_causal|MAE": 0.0269,
+    "SPX|turbulent|replication|author|HAR vs HARX_causal|QLIKE": 0.1962,
+    "SPX|turbulent|replication|all_test_rows|HAR vs HARX|MSE": 0.0851,
+    "SPX|turbulent|replication|all_test_rows|HAR vs HARX|MAE": 0.16,
+    "SPX|turbulent|replication|all_test_rows|HAR vs HARX|QLIKE": 0.0958,
+    "SPX|turbulent|replication|all_test_rows|HAR vs HARX_causal|MSE": 0.2432,
+    "SPX|turbulent|replication|all_test_rows|HAR vs HARX_causal|MAE": 0.0269,
+    "SPX|turbulent|replication|all_test_rows|HAR vs HARX_causal|QLIKE": 0.1962,
+    "DJI|full|author_workbook|author|HAR vs HARX|MSE": 0.0473,
+    "DJI|full|author_workbook|author|HAR vs HARX|MAE": 0.965,
+    "DJI|full|author_workbook|author|HAR vs HARX|QLIKE": 0.0365,
+    "DJI|full|replication|author|HAR vs HARX|MSE": 0.0656,
+    "DJI|full|replication|author|HAR vs HARX|MAE": 0.6199,
+    "DJI|full|replication|author|HAR vs HARX|QLIKE": 0.0476,
+    "DJI|full|replication|author|HAR vs HARX_causal|MSE": 0.3753,
+    "DJI|full|replication|author|HAR vs HARX_causal|MAE": 0.0308,
+    "DJI|full|replication|author|HAR vs HARX_causal|QLIKE": 0.4549,
+    "DJI|full|replication|all_test_rows|HAR vs HARX|MSE": 0.0664,
+    "DJI|full|replication|all_test_rows|HAR vs HARX|MAE": 0.6196,
+    "DJI|full|replication|all_test_rows|HAR vs HARX|QLIKE": 0.0481,
+    "DJI|full|replication|all_test_rows|HAR vs HARX_causal|MSE": 0.3836,
+    "DJI|full|replication|all_test_rows|HAR vs HARX_causal|MAE": 0.034,
+    "DJI|full|replication|all_test_rows|HAR vs HARX_causal|QLIKE": 0.4636,
+    "DJI|turbulent|author_workbook|author|HAR vs HARX|MSE": 0.0368,
+    "DJI|turbulent|author_workbook|author|HAR vs HARX|MAE": 0.0605,
+    "DJI|turbulent|author_workbook|author|HAR vs HARX|QLIKE": 0.0511,
+    "DJI|turbulent|replication|author|HAR vs HARX|MSE": 0.0545,
+    "DJI|turbulent|replication|author|HAR vs HARX|MAE": 0.1093,
+    "DJI|turbulent|replication|author|HAR vs HARX|QLIKE": 0.0565,
+    "DJI|turbulent|replication|author|HAR vs HARX_causal|MSE": 0.3882,
+    "DJI|turbulent|replication|author|HAR vs HARX_causal|MAE": 0.0401,
+    "DJI|turbulent|replication|author|HAR vs HARX_causal|QLIKE": 0.3294,
+    "DJI|turbulent|replication|all_test_rows|HAR vs HARX|MSE": 0.0545,
+    "DJI|turbulent|replication|all_test_rows|HAR vs HARX|MAE": 0.1093,
+    "DJI|turbulent|replication|all_test_rows|HAR vs HARX|QLIKE": 0.0565,
+    "DJI|turbulent|replication|all_test_rows|HAR vs HARX_causal|MSE": 0.3882,
+    "DJI|turbulent|replication|all_test_rows|HAR vs HARX_causal|MAE": 0.0401,
+    "DJI|turbulent|replication|all_test_rows|HAR vs HARX_causal|QLIKE": 0.3294,
+    "RUT|full|author_workbook|author|HAR vs HARX|MSE": 0.0568,
+    "RUT|full|author_workbook|author|HAR vs HARX|MAE": 0.621,
+    "RUT|full|author_workbook|author|HAR vs HARX|QLIKE": 0.0936,
+    "RUT|full|replication|author|HAR vs HARX|MSE": 0.0692,
+    "RUT|full|replication|author|HAR vs HARX|MAE": 0.6158,
+    "RUT|full|replication|author|HAR vs HARX|QLIKE": 0.1462,
+    "RUT|full|replication|author|HAR vs HARX_causal|MSE": 0.7957,
+    "RUT|full|replication|author|HAR vs HARX_causal|MAE": 0.0454,
+    "RUT|full|replication|author|HAR vs HARX_causal|QLIKE": 0.8422,
+    "RUT|full|replication|all_test_rows|HAR vs HARX|MSE": 0.0696,
+    "RUT|full|replication|all_test_rows|HAR vs HARX|MAE": 0.6416,
+    "RUT|full|replication|all_test_rows|HAR vs HARX|QLIKE": 0.1449,
+    "RUT|full|replication|all_test_rows|HAR vs HARX_causal|MSE": 0.8064,
+    "RUT|full|replication|all_test_rows|HAR vs HARX_causal|MAE": 0.0515,
+    "RUT|full|replication|all_test_rows|HAR vs HARX_causal|QLIKE": 0.8752,
+    "RUT|turbulent|author_workbook|author|HAR vs HARX|MSE": 0.0428,
+    "RUT|turbulent|author_workbook|author|HAR vs HARX|MAE": 0.121,
+    "RUT|turbulent|author_workbook|author|HAR vs HARX|QLIKE": 0.0124,
+    "RUT|turbulent|replication|author|HAR vs HARX|MSE": 0.0513,
+    "RUT|turbulent|replication|author|HAR vs HARX|MAE": 0.1582,
+    "RUT|turbulent|replication|author|HAR vs HARX|QLIKE": 0.0176,
+    "RUT|turbulent|replication|author|HAR vs HARX_causal|MSE": 0.8774,
+    "RUT|turbulent|replication|author|HAR vs HARX_causal|MAE": 0.1363,
+    "RUT|turbulent|replication|author|HAR vs HARX_causal|QLIKE": 0.6136,
+    "RUT|turbulent|replication|all_test_rows|HAR vs HARX|MSE": 0.0513,
+    "RUT|turbulent|replication|all_test_rows|HAR vs HARX|MAE": 0.1582,
+    "RUT|turbulent|replication|all_test_rows|HAR vs HARX|QLIKE": 0.0176,
+    "RUT|turbulent|replication|all_test_rows|HAR vs HARX_causal|MSE": 0.8774,
+    "RUT|turbulent|replication|all_test_rows|HAR vs HARX_causal|MAE": 0.1363,
+    "RUT|turbulent|replication|all_test_rows|HAR vs HARX_causal|QLIKE": 0.6136
+  },
+  "dm_har_vs_harx_published": {
+    "SPX|full": [
+      0.1,
+      0.6,
+      0.14
+    ],
+    "RUT|full": [
+      0.05,
+      0.62,
+      0.09
+    ],
+    "DJI|full": [
+      0.04,
+      0.96,
+      0.03
+    ],
+    "SPX|turbulent": [
+      0.05,
+      0.08,
+      0.08
+    ],
+    "RUT|turbulent": [
+      0.04,
+      0.12,
+      0.01
+    ],
+    "DJI|turbulent": [
+      0.03,
+      0.06,
+      0.05
+    ]
+  },
+  "extension": {
+    "SPX|common|HAR_fixed": {
+      "RMSE": 0.003968,
+      "MAE": 0.002693,
+      "QLIKE": 0.088634,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "SPX|common|HAR_recursive": {
+      "RMSE": 0.003951,
+      "MAE": 0.002683,
+      "QLIKE": 0.088422,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "SPX|common|HARX_fixed": {
+      "RMSE": 0.003996,
+      "MAE": 0.002725,
+      "QLIKE": 0.089342,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "SPX|common|HARX_recursive": {
+      "RMSE": 0.003972,
+      "MAE": 0.002704,
+      "QLIKE": 0.08909,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "SPX|common|HARX_causal_fixed": {
+      "RMSE": 0.003975,
+      "MAE": 0.002698,
+      "QLIKE": 0.088528,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "SPX|common|HARX_causal_recursive": {
+      "RMSE": 0.003953,
+      "MAE": 0.002684,
+      "QLIKE": 0.088335,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "SPX|full_extension|HAR_fixed": {
+      "RMSE": 0.004138,
+      "MAE": 0.00276,
+      "QLIKE": 0.090107,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "SPX|full_extension|HAR_recursive": {
+      "RMSE": 0.00412,
+      "MAE": 0.002751,
+      "QLIKE": 0.089729,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "SPX|full_extension|HARX_causal_fixed": {
+      "RMSE": 0.004143,
+      "MAE": 0.002764,
+      "QLIKE": 0.089929,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "SPX|full_extension|HARX_causal_recursive": {
+      "RMSE": 0.004121,
+      "MAE": 0.002751,
+      "QLIKE": 0.089619,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "DJI|common|HAR_fixed": {
+      "RMSE": 0.003255,
+      "MAE": 0.002262,
+      "QLIKE": 0.072107,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "DJI|common|HAR_recursive": {
+      "RMSE": 0.003236,
+      "MAE": 0.00226,
+      "QLIKE": 0.072118,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "DJI|common|HARX_fixed": {
+      "RMSE": 0.003287,
+      "MAE": 0.002294,
+      "QLIKE": 0.072929,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "DJI|common|HARX_recursive": {
+      "RMSE": 0.003269,
+      "MAE": 0.002294,
+      "QLIKE": 0.073073,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "DJI|common|HARX_causal_fixed": {
+      "RMSE": 0.003262,
+      "MAE": 0.002268,
+      "QLIKE": 0.072109,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "DJI|common|HARX_causal_recursive": {
+      "RMSE": 0.003238,
+      "MAE": 0.002261,
+      "QLIKE": 0.072083,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "DJI|full_extension|HAR_fixed": {
+      "RMSE": 0.003311,
+      "MAE": 0.002297,
+      "QLIKE": 0.073006,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "DJI|full_extension|HAR_recursive": {
+      "RMSE": 0.003292,
+      "MAE": 0.002295,
+      "QLIKE": 0.072941,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "DJI|full_extension|HARX_causal_fixed": {
+      "RMSE": 0.003318,
+      "MAE": 0.002303,
+      "QLIKE": 0.07298,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "DJI|full_extension|HARX_causal_recursive": {
+      "RMSE": 0.003294,
+      "MAE": 0.002296,
+      "QLIKE": 0.072897,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "RUT|common|HAR_fixed": {
+      "RMSE": 0.0048,
+      "MAE": 0.003399,
+      "QLIKE": 0.082377,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "RUT|common|HAR_recursive": {
+      "RMSE": 0.004782,
+      "MAE": 0.003393,
+      "QLIKE": 0.082517,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "RUT|common|HARX_fixed": {
+      "RMSE": 0.004818,
+      "MAE": 0.003412,
+      "QLIKE": 0.082716,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "RUT|common|HARX_recursive": {
+      "RMSE": 0.004794,
+      "MAE": 0.003395,
+      "QLIKE": 0.082804,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "RUT|common|HARX_causal_fixed": {
+      "RMSE": 0.004815,
+      "MAE": 0.003415,
+      "QLIKE": 0.082537,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "RUT|common|HARX_causal_recursive": {
+      "RMSE": 0.004788,
+      "MAE": 0.003398,
+      "QLIKE": 0.082489,
+      "n": 1158,
+      "first": "2022-03-31",
+      "last": "2026-11-10"
+    },
+    "RUT|full_extension|HAR_fixed": {
+      "RMSE": 0.004804,
+      "MAE": 0.00341,
+      "QLIKE": 0.082413,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "RUT|full_extension|HAR_recursive": {
+      "RMSE": 0.004786,
+      "MAE": 0.003403,
+      "QLIKE": 0.082523,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "RUT|full_extension|HARX_causal_fixed": {
+      "RMSE": 0.00482,
+      "MAE": 0.003428,
+      "QLIKE": 0.082597,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    },
+    "RUT|full_extension|HARX_causal_recursive": {
+      "RMSE": 0.004792,
+      "MAE": 0.003409,
+      "QLIKE": 0.082504,
+      "n": 1176,
+      "first": "2022-03-31",
+      "last": "2026-12-07"
+    }
+  },
+  "extension_dm": {
+    "SPX|common|HAR vs HARX (fixed)|MSE": {
+      "DM": -1.523,
+      "p": 0.1281
+    },
+    "SPX|common|HAR vs HARX (fixed)|MAE": {
+      "DM": -2.483,
+      "p": 0.0132
+    },
+    "SPX|common|HAR vs HARX (fixed)|QLIKE": {
+      "DM": -0.971,
+      "p": 0.3319
+    },
+    "SPX|common|HAR vs HARX_causal (fixed)|MSE": {
+      "DM": -1.039,
+      "p": 0.2989
+    },
+    "SPX|common|HAR vs HARX_causal (fixed)|MAE": {
+      "DM": -1.03,
+      "p": 0.3033
+    },
+    "SPX|common|HAR vs HARX_causal (fixed)|QLIKE": {
+      "DM": 0.358,
+      "p": 0.7206
+    },
+    "SPX|common|HAR vs HARX (recursive)|MSE": {
+      "DM": -1.253,
+      "p": 0.2106
+    },
+    "SPX|common|HAR vs HARX (recursive)|MAE": {
+      "DM": -1.612,
+      "p": 0.1072
+    },
+    "SPX|common|HAR vs HARX (recursive)|QLIKE": {
+      "DM": -0.947,
+      "p": 0.344
+    },
+    "SPX|common|HAR vs HARX_causal (recursive)|MSE": {
+      "DM": -0.688,
+      "p": 0.4915
+    },
+    "SPX|common|HAR vs HARX_causal (recursive)|MAE": {
+      "DM": -0.338,
+      "p": 0.7351
+    },
+    "SPX|common|HAR vs HARX_causal (recursive)|QLIKE": {
+      "DM": 0.697,
+      "p": 0.4857
+    },
+    "SPX|full_extension|HAR vs HARX_causal (fixed)|MSE": {
+      "DM": -0.741,
+      "p": 0.4589
+    },
+    "SPX|full_extension|HAR vs HARX_causal (fixed)|MAE": {
+      "DM": -0.85,
+      "p": 0.3957
+    },
+    "SPX|full_extension|HAR vs HARX_causal (fixed)|QLIKE": {
+      "DM": 0.601,
+      "p": 0.5482
+    },
+    "SPX|full_extension|HAR vs HARX_causal (recursive)|MSE": {
+      "DM": -0.475,
+      "p": 0.635
+    },
+    "SPX|full_extension|HAR vs HARX_causal (recursive)|MAE": {
+      "DM": -0.189,
+      "p": 0.8502
+    },
+    "SPX|full_extension|HAR vs HARX_causal (recursive)|QLIKE": {
+      "DM": 0.88,
+      "p": 0.3792
+    },
+    "DJI|common|HAR vs HARX (fixed)|MSE": {
+      "DM": -1.701,
+      "p": 0.0891
+    },
+    "DJI|common|HAR vs HARX (fixed)|MAE": {
+      "DM": -2.613,
+      "p": 0.0091
+    },
+    "DJI|common|HAR vs HARX (fixed)|QLIKE": {
+      "DM": -1.313,
+      "p": 0.1895
+    },
+    "DJI|common|HAR vs HARX_causal (fixed)|MSE": {
+      "DM": -1.315,
+      "p": 0.1888
+    },
+    "DJI|common|HAR vs HARX_causal (fixed)|MAE": {
+      "DM": -1.481,
+      "p": 0.1388
+    },
+    "DJI|common|HAR vs HARX_causal (fixed)|QLIKE": {
+      "DM": -0.009,
+      "p": 0.9925
+    },
+    "DJI|common|HAR vs HARX (recursive)|MSE": {
+      "DM": -1.688,
+      "p": 0.0917
+    },
+    "DJI|common|HAR vs HARX (recursive)|MAE": {
+      "DM": -2.637,
+      "p": 0.0085
+    },
+    "DJI|common|HAR vs HARX (recursive)|QLIKE": {
+      "DM": -1.407,
+      "p": 0.1596
+    },
+    "DJI|common|HAR vs HARX_causal (recursive)|MSE": {
+      "DM": -0.898,
+      "p": 0.3695
+    },
+    "DJI|common|HAR vs HARX_causal (recursive)|MAE": {
+      "DM": -0.482,
+      "p": 0.6301
+    },
+    "DJI|common|HAR vs HARX_causal (recursive)|QLIKE": {
+      "DM": 0.351,
+      "p": 0.7254
+    },
+    "DJI|full_extension|HAR vs HARX_causal (fixed)|MSE": {
+      "DM": -1.24,
+      "p": 0.2153
+    },
+    "DJI|full_extension|HAR vs HARX_causal (fixed)|MAE": {
+      "DM": -1.596,
+      "p": 0.1108
+    },
+    "DJI|full_extension|HAR vs HARX_causal (fixed)|QLIKE": {
+      "DM": 0.119,
+      "p": 0.9052
+    },
+    "DJI|full_extension|HAR vs HARX_causal (recursive)|MSE": {
+      "DM": -0.877,
+      "p": 0.3804
+    },
+    "DJI|full_extension|HAR vs HARX_causal (recursive)|MAE": {
+      "DM": -0.494,
+      "p": 0.6214
+    },
+    "DJI|full_extension|HAR vs HARX_causal (recursive)|QLIKE": {
+      "DM": 0.437,
+      "p": 0.6622
+    },
+    "RUT|common|HAR vs HARX (fixed)|MSE": {
+      "DM": -1.054,
+      "p": 0.292
+    },
+    "RUT|common|HAR vs HARX (fixed)|MAE": {
+      "DM": -0.981,
+      "p": 0.3269
+    },
+    "RUT|common|HAR vs HARX (fixed)|QLIKE": {
+      "DM": -0.613,
+      "p": 0.5397
+    },
+    "RUT|common|HAR vs HARX_causal (fixed)|MSE": {
+      "DM": -1.337,
+      "p": 0.1815
+    },
+    "RUT|common|HAR vs HARX_causal (fixed)|MAE": {
+      "DM": -1.892,
+      "p": 0.0587
+    },
+    "RUT|common|HAR vs HARX_causal (fixed)|QLIKE": {
+      "DM": -0.444,
+      "p": 0.6575
+    },
+    "RUT|common|HAR vs HARX (recursive)|MSE": {
+      "DM": -0.798,
+      "p": 0.4248
+    },
+    "RUT|common|HAR vs HARX (recursive)|MAE": {
+      "DM": -0.154,
+      "p": 0.8778
+    },
+    "RUT|common|HAR vs HARX (recursive)|QLIKE": {
+      "DM": -0.532,
+      "p": 0.5951
+    },
+    "RUT|common|HAR vs HARX_causal (recursive)|MSE": {
+      "DM": -0.775,
+      "p": 0.4387
+    },
+    "RUT|common|HAR vs HARX_causal (recursive)|MAE": {
+      "DM": -0.775,
+      "p": 0.4384
+    },
+    "RUT|common|HAR vs HARX_causal (recursive)|QLIKE": {
+      "DM": 0.106,
+      "p": 0.9158
+    },
+    "RUT|full_extension|HAR vs HARX_causal (fixed)|MSE": {
+      "DM": -1.418,
+      "p": 0.1566
+    },
+    "RUT|full_extension|HAR vs HARX_causal (fixed)|MAE": {
+      "DM": -2.119,
+      "p": 0.0343
+    },
+    "RUT|full_extension|HAR vs HARX_causal (fixed)|QLIKE": {
+      "DM": -0.505,
+      "p": 0.6138
+    },
+    "RUT|full_extension|HAR vs HARX_causal (recursive)|MSE": {
+      "DM": -0.838,
+      "p": 0.4022
+    },
+    "RUT|full_extension|HAR vs HARX_causal (recursive)|MAE": {
+      "DM": -0.991,
+      "p": 0.3217
+    },
+    "RUT|full_extension|HAR vs HARX_causal (recursive)|QLIKE": {
+      "DM": 0.071,
+      "p": 0.943
+    }
+  },
+  "not_reproduced": {
+    "HARX_exact": "published HARX forecasts not reproduced exactly (see target_and_forecast_checks.*.harx_implied_exog_scan); the author's WD file and HARX code are not in the repository",
+    "NBEATSx": "not run (neuralforecast/torch not installed); published forecasts recomputed from the workbook only",
+    "article_and_corrigendum_text": "not accessible (publisher returns HTTP 403 to automated requests); the corrigendum's content is unknown"
+  }
+}

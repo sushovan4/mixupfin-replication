@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Replication code: Do topological signals forecast market volatility?"
+authors:
+  - family-names: Sharma
+    given-names: Buddha Nath
+  - family-names: Opitz
+    given-names: Joe
+  - family-names: Moser
+    given-names: Adam
+  - family-names: Palrecha
+    given-names: Sayam
+  - family-names: Mitra
+    given-names: Atish
+  - family-names: Majhi
+    given-names: Sushovan
+license: MIT
+preferred-citation:
+  type: article
+  title: "Do Topological Signals Forecast Market Volatility? A Pre-Specified Out-of-Sample Test on 60 Assets"
+  authors:
+    - family-names: Sharma
+      given-names: Buddha Nath
+    - family-names: Opitz
+      given-names: Joe
+    - family-names: Moser
+      given-names: Adam
+    - family-names: Palrecha
+      given-names: Sayam
+    - family-names: Mitra
+      given-names: Atish
+    - family-names: Majhi
+      given-names: Sushovan
+  identifiers:
+    - type: other
+      value: "arXiv:2610.12396"
+  year: 2026

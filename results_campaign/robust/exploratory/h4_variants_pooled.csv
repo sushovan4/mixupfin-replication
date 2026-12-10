@@ -1,0 +1,5 @@
+group,rule,median_gain_bp,n_positive,n_ci_above_0,n
+crypto,cap2,-57.40414327544332,1,0,2
+crypto,moreira_muir,-213.1128707802527,1,0,2
+non-crypto,cap2,-2.834459002746926,3,0,8
+non-crypto,moreira_muir,-3.731644778969057,3,0,8

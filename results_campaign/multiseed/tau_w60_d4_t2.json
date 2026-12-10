@@ -1,0 +1,9 @@
+{
+  "config": "w60_d4_t2",
+  "tau": {
+    "q95": 0.36120414733886713,
+    "q75": 0.14548003673553467
+  },
+  "n_windows": 400,
+  "null": "Gaussian random walk, same embedding/subsampling"
+}

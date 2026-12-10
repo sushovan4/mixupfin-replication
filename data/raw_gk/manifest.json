@@ -1,0 +1,68 @@
+{
+  "SPY_1987-01-01_2026-12-08.csv": {
+    "end": "2026-12-08",
+    "fetched_utc": "2026-12-10T18:31:34.539371+00:00",
+    "first_date": "1993-01-29",
+    "last_date": "2026-12-07",
+    "n_rows": 8522,
+    "price_col": "Close",
+    "sha256": "de7fa9f43eec97ab8edefc0883bab9649229b5e2e88ad90dd713c5d57553ac91",
+    "start": "1987-01-01",
+    "ticker": "SPY"
+  },
+  "^DJI_1987-01-01_2026-12-08.csv": {
+    "end": "2026-12-08",
+    "fetched_utc": "2026-12-10T19:59:02.069944+00:00",
+    "first_date": "1992-01-02",
+    "last_date": "2026-12-07",
+    "n_rows": 8795,
+    "price_col": "Close",
+    "sha256": "aaf218c3d4197be3fd1012873ef70388400990885ed1b943a4a044eaac2e021d",
+    "start": "1987-01-01",
+    "ticker": "^DJI"
+  },
+  "^GSPC_1987-01-01_2026-12-08.csv": {
+    "end": "2026-12-08",
+    "fetched_utc": "2026-12-10T19:59:01.969041+00:00",
+    "first_date": "1987-01-02",
+    "last_date": "2026-12-07",
+    "n_rows": 10059,
+    "price_col": "Close",
+    "sha256": "61d6facb727b5999675ae8e809b03b9c75e784115a46cfc13911b9d393771ec2",
+    "start": "1987-01-01",
+    "ticker": "^GSPC"
+  },
+  "^IXIC_1987-01-01_2026-12-08.csv": {
+    "end": "2026-12-08",
+    "fetched_utc": "2026-12-10T19:59:02.164469+00:00",
+    "first_date": "1987-01-02",
+    "last_date": "2026-12-07",
+    "n_rows": 10059,
+    "price_col": "Close",
+    "sha256": "8e3faea212b7b9b4e75d394d958b4cb577d720f287a957a4350299d3ea487ceb",
+    "start": "1987-01-01",
+    "ticker": "^IXIC"
+  },
+  "^RUT_1987-01-01_2026-12-08.csv": {
+    "end": "2026-12-08",
+    "fetched_utc": "2026-12-10T19:59:02.258809+00:00",
+    "first_date": "1987-09-10",
+    "last_date": "2026-12-07",
+    "n_rows": 9885,
+    "price_col": "Close",
+    "sha256": "0fb8c37c2a6018405c988b2b19a97c765f5988b8e1e419e9de238c7383ce21b3",
+    "start": "1987-01-01",
+    "ticker": "^RUT"
+  },
+  "^VIX_1987-01-01_2026-12-08.csv": {
+    "end": "2026-12-08",
+    "fetched_utc": "2026-12-10T18:35:01.273231+00:00",
+    "first_date": "1990-01-02",
+    "last_date": "2026-12-07",
+    "n_rows": 9304,
+    "price_col": "Close",
+    "sha256": "f21c3662a071b3ff1a3de2d85573217b9ca682b195b55415f7582cdd5af79598",
+    "start": "1987-01-01",
+    "ticker": "^VIX"
+  }
+}

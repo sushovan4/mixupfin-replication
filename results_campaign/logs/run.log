@@ -1,0 +1,18 @@
+2026-12-08T23:16:17Z start set A signals
+2026-12-09T14:28:32Z interrupted at 02:17Z by session end (34/60 set A signal files complete and validated); restarted detached, resuming from cached files
+2026-12-09T14:28:32Z start set A signals
+2026-12-09T15:30:00Z start set A rolling-reference signals
+2026-12-09T15:30:44Z start early primary evaluation of set A
+2026-12-09T15:37:42Z early primary evaluation done: results_campaign/early/set_a/primary.json
+2026-12-09T17:44:15Z start set A evaluation
+2026-12-09T17:48:36Z set A done
+2026-12-09T17:48:36Z waiting for set B inputs
+2026-12-09T17:48:36Z start set B
+2026-12-09T18:04:10Z all done
+2026-12-10T17:48:13Z start robust exploratory
+2026-12-10T18:16:58Z start robust exploratory
+2026-12-10T18:24:52Z done robust exploratory
+2026-12-10T18:24:52Z start robust set_b
+2026-12-10T18:33:34Z done robust set_b
+2026-12-10T18:33:34Z start robust set_a
+2026-12-10T18:34:15Z duplicate robust set_a launched by run_robust.sh stopped; standalone run continues (log robust_set_a.log)
