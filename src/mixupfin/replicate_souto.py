@@ -267,6 +267,70 @@ def dm_test(y, f1, f2, crit: str, h: int = 1) -> tuple:
     return float(stat), float(2 * sps.t.cdf(-abs(stat), df=T - 1))
 
 
+def _loss_diff(y, f1, f2, crit: str) -> np.ndarray:
+    y, f1, f2 = (np.asarray(v, float) for v in (y, f1, f2))
+    if crit == "MSE":
+        return (y - f1) ** 2 - (y - f2) ** 2
+    if crit == "MAE":
+        return np.abs(y - f1) - np.abs(y - f2)
+    return (y / f1 - np.log(y / f1) - 1) - (y / f2 - np.log(y / f2) - 1)
+
+
+def dm_hac(y, f1, f2, crit: str, lags: int) -> tuple:
+    """Diebold-Mariano with a Newey-West (Bartlett) long-run variance and a normal p-value.
+    Daily volatility losses are autocorrelated, so the author's h = 1 statistic (no
+    autocorrelation correction) over-states significance."""
+    d = _loss_diff(y, f1, f2, crit)
+    T, m = len(d), d.mean()
+    e = d - m
+    lrv = e @ e / T
+    for k in range(1, lags + 1):
+        lrv += 2 * (1 - k / (lags + 1)) * (e[k:] @ e[:-k]) / T
+    stat = m / np.sqrt(lrv / T)
+    return float(stat), float(2 * sps.norm.cdf(-abs(stat)))
+
+
+def hac_tables(lags=(0, 5, 10, 20)) -> pd.DataFrame:
+    """HAC Diebold-Mariano for the HAR/HARX comparisons, from the saved forecast files
+    (DEVIATIONS.md D8). Positive statistic: the second model has the smaller loss."""
+    rows = []
+    fo = pd.read_csv(OUT / "forecasts_original_test.csv", index_col=0, parse_dates=True)
+    for sym, f in fo.groupby("index"):
+        for sample, (a, z) in {"full": (f.index[0], f.index[-1]), "turbulent": TURB}.items():
+            g = f[(f.index >= pd.Timestamp(a)) & (f.index <= pd.Timestamp(z)) & f.author_actual.notna()]
+            pairs = [("author_workbook", "author_HAR", "author_HARX", "author_actual"),
+                     ("replication", "HAR", "HARX", "actual"),
+                     ("replication", "HAR", "HARX_causal", "actual")]
+            for src, m1, m2, yc in pairs:
+                for crit in ("MSE", "MAE", "QLIKE"):
+                    r = {"part": "original", "index": sym, "sample": sample, "source": src,
+                         "comparison": f"{m1.replace('author_', '')} vs {m2.replace('author_', '')}",
+                         "loss": crit, "n": len(g),
+                         "p_author_style": dm_test(g[yc], g[m1], g[m2], crit)[1]}
+                    for L in lags:
+                        r[f"DM_L{L}"], r[f"p_L{L}"] = dm_hac(g[yc], g[m1], g[m2], crit, L)
+                    rows.append(r)
+    fe = pd.read_csv(OUT / "forecasts_extension.csv", index_col=0, parse_dates=True)
+    for sym, f in fe.groupby("index"):
+        for wname, g in (("common", f.dropna()), ("full_extension", f)):
+            for scheme in ("fixed", "recursive"):
+                for m2 in ("HARX", "HARX_causal"):
+                    h = g[["actual", f"HAR_{scheme}", f"{m2}_{scheme}"]].dropna()
+                    if len(h) != len(g):
+                        continue
+                    for crit in ("MSE", "MAE", "QLIKE"):
+                        r = {"part": "extension", "index": sym, "sample": wname, "source": "replication",
+                             "comparison": f"HAR vs {m2} ({scheme})", "loss": crit, "n": len(h),
+                             "p_author_style": dm_test(h.actual, h[f"HAR_{scheme}"], h[f"{m2}_{scheme}"], crit)[1]}
+                        for L in lags:
+                            r[f"DM_L{L}"], r[f"p_L{L}"] = dm_hac(h.actual, h[f"HAR_{scheme}"],
+                                                                h[f"{m2}_{scheme}"], crit, L)
+                        rows.append(r)
+    df = pd.DataFrame(rows)
+    df.to_csv(OUT / "dm_hac.csv", index=False)
+    return df
+
+
 def dm_rows(y, f1, f2, **meta) -> list:
     rows = []
     for crit in ("MSE", "MAE", "QLIKE"):
@@ -488,8 +552,13 @@ def run(refresh: bool = False) -> dict:
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--refresh", action="store_true", help="re-download Yahoo data")
+    ap.add_argument("--hac", action="store_true",
+                    help="only recompute the HAC Diebold-Mariano table from the saved forecasts")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
+    if args.hac:
+        print(hac_tables().round(4).to_string(index=False))
+        return
     s = run(args.refresh)
     print(json.dumps(s["spx_full_test_table"], indent=2))
 

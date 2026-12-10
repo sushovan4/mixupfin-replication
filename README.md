@@ -17,7 +17,7 @@ repository.
 | `src/mixupfin/` | The package: topology (Takens embedding, persistence, mixup barcodes), stress score, trading rule, backtests, inference, and the evaluation modules below |
 | `src/mixupfin/campaign.py` | The pre-specified evaluation (frozen; see below) |
 | `src/mixupfin/robust.py`, `multiseed.py`, `placebo.py`, `ablation.py`, `holdout.py` | Exploratory and robustness analyses |
-| `src/mixupfin/multiseed_eval.py`, `trading_exposure.py` | Post-hoc analyses (listed under D8 in `campaign/DEVIATIONS.md`) |
+| `src/mixupfin/multiseed_eval.py`, `trading_exposure.py`, `noise_null.py` | Post-hoc analyses (listed under D8 and D9 in `campaign/DEVIATIONS.md`) |
 | `src/mixupfin/replicate_gk.py`, `replicate_souto.py` | Replications of Gidea & Katz (2018) and Souto (2023), each with an out-of-sample extension |
 | `campaign/` | The analysis plan (`PREREGISTRATION.md`), its freeze record (`FROZEN.json`), the deviations record (`DEVIATIONS.md`), the universe and the run scripts |
 | `results_campaign/` | Result files of the exploratory, confirmatory (set A, set B) and robustness runs |
@@ -82,7 +82,7 @@ Times are for an 8-core laptop.
 | Confirmatory run (sets A and B) | `bash campaign/run_confirmatory.sh` | ~10 h |
 | Robustness | `bash campaign/run_robust.sh` | ~3 h |
 | Replications | `python -m mixupfin.replicate_gk` and `python -m mixupfin.replicate_souto` (each downloads its own data) | ~1 h |
-| Post-hoc analyses | `python -m mixupfin.multiseed_eval --set set_a` and `python -m mixupfin.trading_exposure --set set_a` (likewise `set_b`) | ~30 min |
+| Post-hoc analyses | `python -m mixupfin.multiseed_eval --set set_a`, `python -m mixupfin.trading_exposure --set set_a --matched`, `python -m mixupfin.noise_null --set set_a` (likewise `set_b`) and `python -m mixupfin.replicate_souto --hac` | ~1 h |
 | Multi-seed MP1 | `SET=set_a sbatch --array=0-59 cluster/run_multiseed.sbatch` (or `python -m mixupfin.multiseed --set set_a --series <i>` per series) | ~200 core-hours |
 
 Later steps read the grid's cached components from `results_pegasus/results/` (the directory name is

@@ -1,0 +1,3 @@
+group,n,obs_none_q95,obs_med_max_median,logrw_expected_none_q95,logrw_n_lower_p05,logrw_n_upper_p05,permute_expected_none_q95,permute_n_lower_p05,permute_n_upper_p05
+crypto,23,14,0.13066017627716064,9.43,4,0,15.036000000000003,1,2
+non-crypto,37,10,0.21788883209228516,12.876000000000003,3,1,11.234000000000002,3,1

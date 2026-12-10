@@ -84,3 +84,21 @@ subsample seeds with a persistence threshold on reference bars; and replications
 (2018) and Souto (2023) on their own targets. Added on 2026-12-10, also after the results: the
 evaluation of the multi-seed MP1 signals (`src/mixupfin/multiseed_eval.py`) and a drawdown comparison
 against an exposure-matched volatility-managed Golden Cross (`src/mixupfin/trading_exposure.py`). They run in code outside the frozen `campaign.py`.
+
+## D9. Error in the random-walk null of the multi-seed analysis; further post-hoc analyses (2026-12-10)
+A second review panel (`campaign/PANEL_REPORT_QF.md`) found that `mixupfin.multiseed.noise_tau`
+simulated a Gaussian random walk in *levels* and passed it through the price transform, which shifts a
+window with a non-positive minimum by `x - min + 1` before taking logs. The resulting windows are not
+the log-price random walk the null was meant to be, and the 95th and 75th percentiles of H1 lifetimes it
+produced (0.361/0.145 crypto, 0.315/0.136 funds; `results_campaign/multiseed/tau_*.json`) are wrong.
+The thresholded multi-seed signals computed on the cluster used these values; they are kept as
+computed and are reported as thresholds of 0.36 and 0.31, not as percentiles of a random-walk null.
+The diagnostic "no reference loop above the 95th percentile on 22 of 60 series" was also misread: that
+count is what noise produces. It is replaced by `src/mixupfin/noise_null.py`, which uses positive price
+paths (log-price random walk; the reference window's own returns in random order), 4000 windows for the
+thresholds and 500 simulated reference windows per null, and reports per-series p-values and expected
+counts (`results_campaign/noise_null/<set>/`).
+Further analyses added on 2026-12-10, all exploratory: Diebold–Mariano tests with a Newey–West long-run
+variance for the Souto replication (`python -m mixupfin.replicate_souto --hac`, `dm_hac.csv`); and
+volatility-matched and rolling exposure-matched drawdown comparisons with a date-block bootstrap
+(`python -m mixupfin.trading_exposure --set <set> --matched`, `trading_matched_*.csv`).
